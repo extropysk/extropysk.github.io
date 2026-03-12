@@ -1,19 +1,9 @@
-import image from "@astrojs/image";
+import icon from "astro-icon";
 import tailwind from "@astrojs/tailwind";
 import { defineConfig } from "astro/config";
 
 // https://astro.build/config
 export default defineConfig({
   site: "https://extropy.sk",
-  integrations: [
-    tailwind(),
-    image({
-      serviceEntryPoint: "@astrojs/image/sharp",
-    }),
-  ],
-  vite: {
-    ssr: {
-      external: ["svgo"],
-    },
-  },
+  integrations: [tailwind(), icon()],
 });

@@ -10,3 +10,8 @@ a,
   @apply bg-clip-text text-transparent;
   @apply bg-gradient-to-br from-indigo-500 via-purple-500 to-fuchsia-500;
 }
+
+/* astro-icon v1 sets width/height="1em" on SVGs; let CSS classes control sizing */
+svg[data-icon] {
+  width: auto;
+}

@@ -1,3 +1,11 @@
+/* astro-icon renders width/height attributes (eg. 1em); drop them so the
+   h-* utility drives the size and the width follows the aspect ratio.
+   :where() keeps specificity at 0 so any utility class still wins */
+:where([data-icon]) {
+  width: auto;
+  height: auto;
+}
+
 /* TODO: consider creating <Button> and <GradientText> components */
 a,
 .btn {

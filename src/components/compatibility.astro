@@ -49,36 +49,36 @@ const be: Array<CompatibilityItem> = [
   },
 ];
 
-const infrastructure: Array<CompatibilityItem> = [
+const tools: Array<CompatibilityItem> = [
   {
     title: "AWS",
     icon: "simple-icons:amazonaws",
     url: "https://aws.amazon.com/",
   },
   {
-    title: "Docker",
-    icon: "simple-icons:docker",
-    url: "https://www.docker.com/",
-  },
-  {
-    title: "Grafana",
-    icon: "simple-icons:grafana",
-    url: "https://grafana.com/",
-  },
-  {
     title: "GitHub",
     icon: "simple-icons:github",
     url: "https://github.com/",
   },
+  {
+    title: "Claude",
+    icon: "simple-icons:claude",
+    url: "https://claude.com/claude-code",
+  },
+  {
+    title: "Codex",
+    icon: "simple-icons:openai",
+    url: "https://openai.com/codex/",
+  },
 ];
 ---
 
-<ContentSection title="Tech stack" id="tech">
+<ContentSection title="Tech" id="tech">
   <Fragment slot="lead">
     Ship reliable <span class="text-primary"
     >JavaScript</span> apps with battle-tested technologies.
   </Fragment>
   <CompatibilityList items={fe} title="frontend" />
   <CompatibilityList items={be} title="backend" />
-  <CompatibilityList items={infrastructure} title="infrastructure" />
+  <CompatibilityList items={tools} title="tools" />
 </ContentSection>
